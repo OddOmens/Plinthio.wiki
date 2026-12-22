@@ -1,0 +1,1 @@
+Plinthio's wiki is built from [docs/](https://github.com/OddOmens/Plinthio/tree/main/docs) on every change. Spotted a mistake? [Open an issue](https://github.com/OddOmens/Plinthio/issues/new/choose) or edit the page's source file.
