@@ -2,6 +2,8 @@ What went into each release and why, newest first. The short version of every ch
 
 | Release | Summary |
 | --- | --- |
+| [v1.18.0](Release-v1.18.0) | Minor release: **import from other apps** (16 sources across reading apps and e-readers, book, audiobook and comic servers, film/show/anime trackers and media servers, plus an optional welcome step), **Libraries as… |
+| [v1.17.0](Release-v1.17.0) | Minor release: **metadata edits that stick** (field locks, conflict detection and a new editor), the six colour themes from the iOS app, a regrouped account menu, **Find a setting**, a side bar with libraries, lists… |
 | [v1.16.0](Release-v1.16.0) | Minor release: **Plinthio Server for macOS and Windows**, a menu bar / system tray app that runs the same server as the Docker image with nothing else to install, plus VideoToolbox and AMD AMF hardware encoding,… |
 | [v1.15.0](Release-v1.15.0) | Minor release: smart lists, lists on Home, linked ebook and audiobook editions, Up Next, podcasts, MOBI / AZW3 / FB2, Calibre and Kobo sync, Hardcover and Goodreads / StoryGraph import and export, a reading goal and… |
 | [v1.14.0](Release-v1.14.0) | Minor release: each account can hide a **whole series** or **everything by an author**, and a new `/api/hidden` route lets the phone and desktop apps sync everything an account has hidden. User-facing notes live in… |

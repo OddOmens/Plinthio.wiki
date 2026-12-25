@@ -8,7 +8,7 @@
 
 **Using Plinthio**
 
-- [Libraries](Libraries)
+- [Media folders](Libraries)
 - [Reading and listening](Reading-and-Listening)
 - [Movies and shows](Movies-and-Shows)
 - [Live TV](Live-TV)
