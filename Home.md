@@ -40,7 +40,7 @@
 
 | Page | Covers |
 | --- | --- |
-| [Accounts and access](Accounts-and-Access) | Roles, content limits, Kids Mode, hiding titles, expiring accounts, two-factor sign-in, away from home, API keys, sessions |
+| [Accounts and access](Accounts-and-Access) | Roles, content limits, Kids Mode, hiding titles, expiring accounts, two-factor sign-in, away from home, API keys, sessions, security at a glance |
 | [Away from home](Away-from-Home) | Tailscale, a web address for guests (Caddy add-on), who can use Plinthio from where, keeping it safe |
 | [Administration](Administration) | The admin panel tab by tab: Find a setting, Overview, Media folders, Health, Metadata, Kids Mode, Users, Activity, Stats, Appearance, Features, Playback, Live TV, Network, Backups, Logs; restoring backups; update notices |
 
